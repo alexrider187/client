@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE = 'https://sever-2wib.onrender.com/api'; // Update with your backend URL
+const API_BASE = 'https://sever-2wib.onrender.com/api';
 
 const api = axios.create({
   baseURL: API_BASE,
